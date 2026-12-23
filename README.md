@@ -1,4 +1,4 @@
-# Bean Flames — beanflames.online
+# Bean Flames
 
 Marketing site for **Bean Flames**, a Bulgarian startup (Teenovator program) that turns spent coffee grounds into bio-pellets for heating — circular economy, zero wood.
 
